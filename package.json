@@ -1,0 +1,35 @@
+{
+  "name": "@world-of-metarang/i18n-engine",
+  "version": "1.1.0",
+  "description": "Canonical 7-Language Localization Registry, Key Parity Synchronizer & Flag Asset Engine for WORLD-OF-METARANG",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs"
+    },
+    "./manifest": "./dist/i18n-manifest.json",
+    "./locales": "./registry/locales.json"
+  },
+  "files": [
+    "dist",
+    "lang",
+    "registry",
+    "flags",
+    "readme.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/sync-i18n-keys.mjs",
+    "lint": "node scripts/sync-i18n-keys.mjs --check",
+    "typecheck": "node scripts/sync-i18n-keys.mjs --check",
+    "pretest": "npm run build",
+    "test": "node --test tests/i18n-parity.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.1.0",
+  "default_locale": "fa",
+  "total_locales": 7,
+  "locales": [
+    {
+      "code": "fa",
+      "bcp47": "fa-IR",
+      "nameEn": "Persian",
+      "nameNative": "فارسی",
+      "dir": "rtl",
+      "isDefault": true,
+      "flag": "flags/ir.svg"
+    },
+    {
+      "code": "en",
+      "bcp47": "en-US",
+      "nameEn": "English",
+      "nameNative": "English",
+      "dir": "ltr",
+      "isDefault": false,
+      "flag": "flags/gb.svg"
+    },
+    {
+      "code": "ar",
+      "bcp47": "ar-SA",
+      "nameEn": "Arabic",
+      "nameNative": "العربية",
+      "dir": "rtl",
+      "isDefault": false,
+      "flag": "flags/arab.svg"
+    },
+    {
+      "code": "ru",
+      "bcp47": "ru-RU",
+      "nameEn": "Russian",
+      "nameNative": "Русский",
+      "dir": "ltr",
+      "isDefault": false,
+      "flag": "flags/ru.svg"
+    },
+    {
+      "code": "zh",
+      "bcp47": "zh-CN",
+      "nameEn": "Chinese (Simplified)",
+      "nameNative": "简体中文",
+      "dir": "ltr",
+      "isDefault": false,
+      "flag": "flags/cn.svg"
+    },
+    {
+      "code": "tr",
+      "bcp47": "tr-TR",
+      "nameEn": "Turkish",
+      "nameNative": "Türkçe",
+      "dir": "ltr",
+      "isDefault": false,
+      "flag": "flags/tr.svg"
+    },
+    {
+      "code": "ja",
+      "bcp47": "ja-JP",
+      "nameEn": "Japanese",
+      "nameNative": "日本語",
+      "dir": "ltr",
+      "isDefault": false,
+      "flag": "flags/jp.svg"
+    }
+  ]
+}
