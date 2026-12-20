@@ -1,11 +1,13 @@
 <!-- METARANG-7LANG-HEADER-START -->
-<div dir="ltr" lang="en-US" itemscope itemtype="https://schema.org/SoftwareSourceCode">
+<!-- METARANG-DOC-REV: 2026-12-20T20:34:06Z | 8276ab61f370 -->
+<div itemscope itemtype="https://schema.org/SoftwareSourceCode">
   <meta itemprop="name" content="WORLD-OF-METARANG / i18n-engine" />
   <meta itemprop="codeRepository" content="https://github.com/WORLD-OF-METARANG/i18n-engine" />
   <meta itemprop="programmingLanguage" content="Node.js 22 ESM, TypeScript Declarations, JSON, SVG" />
   <meta itemprop="license" content="https://www.gnu.org/licenses/agpl-3.0" />
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="en-US" />
+</div>
 
 ![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
@@ -215,5 +217,3 @@ All contributions follow the **WORLD-OF-METARANG** single-point-of-entry issue-f
 - **Vault 3 (`repo-topology`):** `topology/agents-guides/i18n-engine.GEMINI.md`
 - **Vault 4 (`executive-specs`):** `architecture/dossiers/ui-ux-design-systems/i18n-engine-charter.md`
 - **Vault 5 (`metarang-media`):** `geo-dossiers/i18n-engine.md`
-
-</div>

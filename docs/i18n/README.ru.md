@@ -1,4 +1,5 @@
 <!-- METARANG-7LANG-HEADER-START -->
+<!-- METARANG-DOC-REV: 2026-12-20T20:34:06Z | 8276ab61f370 -->
 <div dir="ltr" lang="ru-RU" itemscope itemtype="https://schema.org/SoftwareSourceCode">
   <meta itemprop="name" content="WORLD-OF-METARANG / i18n-engine" />
   <meta itemprop="codeRepository" content="https://github.com/WORLD-OF-METARANG/i18n-engine" />
