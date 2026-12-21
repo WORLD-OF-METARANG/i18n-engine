@@ -8,7 +8,7 @@
 
 # Critical CI/CD, Governance & Repository Configuration (Hard-Locked)
 /.github/ @hosseinqadiri
-/CODEOWNERS @hosseinqadiri
+/.github/CODEOWNERS @hosseinqadiri
 
 # Container, Build & Runtime Infrastructure (Hard-Locked)
 Dockerfile* @hosseinqadiri
